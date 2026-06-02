@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CC Times | Global Finance Reader</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <p class="edition-label">Global Finance Reader</p>
+    <nav class="section-nav" aria-label="Sections">
+      <a href="#markets">Markets</a>
+      <a href="#economy">Economy</a>
+      <a href="#companies">Companies</a>
+      <a href="#commodities">Commodities</a>
+    </nav>
+    <time class="edition-date" datetime="2026-06-02">June 2, 2026</time>
+  </header>
+
+  <main>
+    <section class="masthead" aria-label="Publication name">
+      <a class="brand" href="#" aria-label="CC Times home">
+        <span class="brand-mark"></span>
+        <span>CC Times</span>
+      </a>
+    </section>
+
+    <section class="edition-strip" aria-label="Edition summary">
+      <p>English finance digest</p>
+      <p>CNBC / MarketWatch / Yahoo Finance</p>
+      <p>Curated market briefing</p>
+    </section>
+
+    <section class="filters" aria-label="News filters">
+      <button class="filter-button is-active" type="button" data-filter="All">All</button>
+      <button class="filter-button" type="button" data-filter="CNBC">CNBC</button>
+      <button class="filter-button" type="button" data-filter="MarketWatch">MarketWatch</button>
+      <button class="filter-button" type="button" data-filter="Yahoo Finance">Yahoo Finance</button>
+    </section>
+
+    <section class="hero-grid" aria-label="Lead story">
+      <article class="lead-story" id="leadStory"></article>
+      <aside class="signal-panel" aria-label="Market signals">
+        <div>
+          <p class="kicker">Market Themes</p>
+          <h2>Rates, AI capex, energy, and the shape of the dollar trade.</h2>
+        </div>
+        <ul class="signal-list">
+          <li><span>Fed path</span><strong>Higher for longer debate</strong></li>
+          <li><span>Equities</span><strong>Megacap leadership watch</strong></li>
+          <li><span>Commodities</span><strong>Oil supply risk premium</strong></li>
+          <li><span>Havens</span><strong>Gold demand remains sticky</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="content-grid" aria-label="Latest finance stories">
+      <div class="section-heading">
+        <p class="kicker">Selected Stories</p>
+        <h2>CC Times Breaking News</h2>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <section class="source-notes" aria-label="Source notes">
+      <div>
+        <p class="kicker">Source Strategy</p>
+        <h2>Chosen for crawler-friendly public feeds and broad market coverage.</h2>
+      </div>
+      <div class="source-columns">
+        <article>
+          <h3>CNBC</h3>
+          <p>Useful for markets, macro, technology, earnings, and widely syndicated finance coverage.</p>
+        </article>
+        <article>
+          <h3>MarketWatch</h3>
+          <p>Strong fit for market snapshots, strategist commentary, stocks, yields, oil, and gold.</p>
+        </article>
+        <article>
+          <h3>Yahoo Finance</h3>
+          <p>RSS-friendly aggregation with company, index, earnings, and macro market stories.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Headlines link to source pages; summaries are shortened editorial blurbs for layout demonstration.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
